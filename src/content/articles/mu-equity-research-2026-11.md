@@ -13,7 +13,7 @@ excerpt: "Independent, program-generated Micron equity research covering the HBM
 
 ## Executive overview
 
-Micron’s fiscal Q4 revenue reached **$54.229 billion**, up from **$11.315 billion** a year earlier. GAAP gross margin rose to **86.8%** from **44.7%**, and diluted EPS increased to **$32.87** from **$2.83**. The earnings release also reported a sharp rise in revenue from the preceding quarter, which recorded **$41.456 billion**. For fiscal Q1 2027, management guided to **$61.5 billion** in revenue, plus or minus **$1.5 billion**. The company scheduled that report for **December 17, 2026**. [Micron fiscal Q4 results][release], [Earnings date][earnings]
+Micron’s fiscal Q4 revenue reached **\$54.229 billion**, up from **\$11.315 billion** a year earlier. GAAP gross margin rose to **86.8%** from **44.7%**, and diluted EPS increased to **\$32.87** from **\$2.83**. The earnings release also reported a sharp rise in revenue from the preceding quarter, which recorded **\$41.456 billion**. For fiscal Q1 2027, management guided to **\$61.5 billion** in revenue, plus or minus **\$1.5 billion**. The company scheduled that report for **December 17, 2026**. [Micron fiscal Q4 results][release], [Earnings date][earnings]
 
 The research question is whether the move to HBM4 can sustain earnings as competitors expand production and conventional DRAM prices cycle. The current earnings base gives Micron cash to fund capacity growth. It also makes the stock’s trailing earnings multiple particularly sensitive to how much of today’s margin persists.
 
@@ -21,11 +21,11 @@ The research question is whether the move to HBM4 can sustain earnings as compet
 
 | Metric | Q4 FY2026 | Q4 FY2025 |
 |---|---:|---:|
-| Revenue | $54.229B | $11.315B |
-| GAAP gross profit | $47.047B | $5.054B |
-| GAAP operating income | $43.751B | $3.654B |
-| GAAP net income | $37.701B | $3.201B |
-| GAAP diluted EPS | $32.87 | $2.83 |
+| Revenue | \$54.229B | \$11.315B |
+| GAAP gross profit | \$47.047B | \$5.054B |
+| GAAP operating income | \$43.751B | \$3.654B |
+| GAAP net income | \$37.701B | \$3.201B |
+| GAAP diluted EPS | \$32.87 | \$2.83 |
 
 *Source [Micron’s September 30, 2026 earnings release][release].*
 
@@ -41,14 +41,14 @@ The research question is whether the move to HBM4 can sustain earnings as compet
 | Ticker | MU |
 | Website | [micron.com](https://www.micron.com/) |
 
-Micron manufactures memory and storage, including DRAM, HBM, NAND and solid-state drives. Its audited fiscal 2026 product revenue included **$100.679 billion in DRAM**, about **76%** of company revenue. DRAM includes both HBM and conventional products, so the figure represents broader memory exposure. [Micron FY2026 Form 10-K][filing]
+Micron manufactures memory and storage, including DRAM, HBM, NAND and solid-state drives. Its audited fiscal 2026 product revenue included **\$100.679 billion in DRAM**, about **76%** of company revenue. DRAM includes both HBM and conventional products, so the figure represents broader memory exposure. [Micron FY2026 Form 10-K][filing]
 
 ### Industry and supply-chain considerations
 
 - **HBM production.** HBM stacks multiple DRAM dies to deliver memory bandwidth to AI accelerators. Yield, stacking capacity and customer qualification affect how much supply can reach a given accelerator platform. Micron announced high-volume production of HBM4 designed for NVIDIA Vera Rubin. [Micron investor news][micron-news]
 - **Competition.** Counterpoint estimated Q2 2026 global HBM revenue shares of approximately 50% for SK hynix, 33% for Samsung Electronics and 18% for Micron. The shares are rounded. Samsung reported an increase in HBM4 sales in Q3, making the next product transition a test of Micron’s competitive position. [Counterpoint HBM share data][hbm], [Samsung Q3 results][samsung]
 - **Advanced packaging.** TSMC’s CoWoS connects accelerator dies and HBM at the package level. Tight packaging capacity can limit shipments even when enough memory stacks are available. [TrendForce on advanced packaging][packaging]
-- **Memory pricing and investment.** A greater allocation of DRAM wafer capacity to HBM can tighten supply for conventional products. Capacity expansion can eventually reverse that pressure. Micron’s fiscal 2026 gross cash spending on property, plant and equipment reached **$30.712 billion**, up from **$15.857 billion** in fiscal 2025. [Micron FY2026 Form 10-K][filing]
+- **Memory pricing and investment.** A greater allocation of DRAM wafer capacity to HBM can tighten supply for conventional products. Capacity expansion can eventually reverse that pressure. Micron’s fiscal 2026 gross cash spending on property, plant and equipment reached **\$30.712 billion**, up from **\$15.857 billion** in fiscal 2025. [Micron FY2026 Form 10-K][filing]
 
 ## Historical financial analysis
 
@@ -66,29 +66,29 @@ Micron manufactures memory and storage, including DRAM, HBM, NAND and solid-stat
 
 | Fiscal year end | 2026-09-03 | 2025-08-28 | 2024-08-29 |
 |---|---:|---:|---:|
-| Revenue | $133.19B | $37.38B | $25.11B |
-| Cost of revenue | $25.68B | $22.50B | $19.50B |
-| Gross profit | $107.50B | $14.87B | $5.61B |
-| Research and development | $5.65B | $3.80B | $3.43B |
-| Operating income | $99.34B | $9.77B | $1.30B |
-| Net income | $84.97B | $8.54B | $778.00M |
-| Diluted EPS | $74.33 | $7.59 | $0.70 |
-| Operating cash flow | $89.67B | $17.52B | $8.51B |
-| Capital expenditure | -$30.71B | -$15.86B | -$8.39B |
-| Free cash flow | $58.96B | $1.67B | $121.00M |
+| Revenue | \$133.19B | \$37.38B | \$25.11B |
+| Cost of revenue | \$25.68B | \$22.50B | \$19.50B |
+| Gross profit | \$107.50B | \$14.87B | \$5.61B |
+| Research and development | \$5.65B | \$3.80B | \$3.43B |
+| Operating income | \$99.34B | \$9.77B | \$1.30B |
+| Net income | \$84.97B | \$8.54B | \$778.00M |
+| Diluted EPS | \$74.33 | \$7.59 | \$0.70 |
+| Operating cash flow | \$89.67B | \$17.52B | \$8.51B |
+| Capital expenditure | -\$30.71B | -\$15.86B | -\$8.39B |
+| Free cash flow | \$58.96B | \$1.67B | \$121.00M |
 
 *Source [Micron FY2026 Form 10-K][filing]. The program calculates free cash flow as operating cash flow less gross cash purchases of property, plant and equipment. Micron’s earnings release separately reports adjusted free cash flow using net capital expenditures.* [Micron’s calculation][release]
 
 ## Market valuation snapshot
 
-At the **$646.95** November 27 close, Micron traded at **8.70×** its **$74.33** FY2026 GAAP diluted EPS. This calculation uses the last completed fiscal year. Fiscal 2026 gross margin was **80.72%**, versus **39.79%** in fiscal 2025, illustrating how quickly the earnings denominator can change. [Yahoo Finance closing prices][price], [Micron FY2026 Form 10-K][filing]
+At the **\$646.95** November 27 close, Micron traded at **8.70×** its **\$74.33** FY2026 GAAP diluted EPS. This calculation uses the last completed fiscal year. Fiscal 2026 gross margin was **80.72%**, versus **39.79%** in fiscal 2025, illustrating how quickly the earnings denominator can change. [Yahoo Finance closing prices][price], [Micron FY2026 Form 10-K][filing]
 
 ### Share-price performance and risk
 
 |   |   |
 |---|---:|
-| Last close | $646.95 (2026-11-27) |
-| 52-week range | $221.69 - $1,255.00 |
+| Last close | \$646.95 (2026-11-27) |
+| 52-week range | \$221.69 - \$1,255.00 |
 | Return, 1 month | -34.20% |
 | Return, 3 months | -30.65% |
 | Return, 6 months | -33.37% |
@@ -96,8 +96,8 @@ At the **$646.95** November 27 close, Micron traded at **8.70×** its **$74.33**
 | Return, 3 years | +743.37% |
 | Volatility, 1 year (annualised) | 87.55% |
 | Largest fall from a high, 1 year | -51.01% |
-| 50-day moving average | $888.86 (price below) |
-| 200-day moving average | $777.66 (price below) |
+| 50-day moving average | \$888.86 (price below) |
+| 200-day moving average | \$777.66 (price below) |
 
 *Source Yahoo Finance daily closes through November 27, 2026, calculated by the report generator.* [Yahoo Finance closing prices][price]
 
@@ -105,11 +105,11 @@ At the **$646.95** November 27 close, Micron traded at **8.70×** its **$74.33**
 
 The table holds the November 27 closing price fixed and varies annual diluted EPS. The 75% and 50% cases are illustrative sensitivity assumptions. No probability or fair-value price target is assigned.
 
-| Annual diluted EPS assumption | EPS | Implied P/E at $646.95 |
+| Annual diluted EPS assumption | EPS | Implied P/E at \$646.95 |
 |---|---:|---:|
-| FY2026 reported | $74.33 | 8.70× |
-| 75% of FY2026 | $55.75 | 11.61× |
-| 50% of FY2026 | $37.17 | 17.41× |
+| FY2026 reported | \$74.33 | 8.70× |
+| 75% of FY2026 | \$55.75 | 11.61× |
+| 50% of FY2026 | \$37.17 | 17.41× |
 
 ### What could change the assessment?
 
