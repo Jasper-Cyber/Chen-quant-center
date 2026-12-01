@@ -11,6 +11,8 @@ excerpt: "Independent, program-generated Micron equity research covering the HBM
 
 > **Research note.** The CS665 Python `equity_report` program generated the historical financial and market tables. Annual figures were generated from a CSV transcribed from Micron’s FY2026 Form 10-K, using the filing’s fiscal dates. Market indicators came from Yahoo Finance. The generator ran without an AI text model. The editorial analysis was drafted with AI assistance and checked against company disclosures and the sources below.
 
+> **For education and learning purposes only.** This article contains illustrative business scenarios. It does not provide investment advice, trade recommendations, or price targets.
+
 ## Executive overview
 
 Micron’s fiscal Q4 revenue reached **\$54.229 billion**, up from **\$11.315 billion** a year earlier. GAAP gross margin rose to **86.8%** from **44.7%**, and diluted EPS increased to **\$32.87** from **\$2.83**. The earnings release also reported a sharp rise in revenue from the preceding quarter, which recorded **\$41.456 billion**. For fiscal Q1 2027, management guided to **\$61.5 billion** in revenue, plus or minus **\$1.5 billion**. The company scheduled that report for **December 17, 2026**. [Micron fiscal Q4 results][release], [Earnings date][earnings]
@@ -100,6 +102,22 @@ At the **\$646.95** November 27 close, Micron traded at **8.70×** its **\$74.33
 | 200-day moving average | \$777.66 (price below) |
 
 *Source Yahoo Finance daily closes through November 27, 2026, calculated by the report generator.* [Yahoo Finance closing prices][price]
+
+## Bear, Base, and Bull Scenarios
+
+Micron reported **\$133.188 billion** in FY2026 revenue and **\$84.969 billion** in GAAP net income for the fiscal year ended September 3, 2026. The revenue figure is the baseline. [Micron FY2026 Form 10-K][filing]
+
+The growth and net-margin assumptions below are illustrative editorial inputs. The report generator calculates scenario revenue and net income from those inputs. The cases have no assigned probabilities.
+
+| Scenario | Revenue growth | Revenue | Net margin | Net income | Operating assumptions |
+|---|---:|---:|---:|---:|---|
+| Bear | +15% | \$153.2B | 45% | \$68.9B | Conventional DRAM pricing falls sooner than assumed and HBM customer ramps slow. Lower pricing reduces operating leverage. |
+| Base | +55% | \$206.4B | 57% | \$117.7B | HBM4 supports the product mix while conventional DRAM pricing eases from tight-supply levels. Revenue rises and net margin normalizes. |
+| Bull | +70% | \$226.4B | 64% | \$144.9B | Tight memory supply persists, HBM shipments scale, and strong pricing and mix support margins near FY2026 levels. |
+
+## 12-Month Operating Outlook
+
+The base case points to higher revenue and net income over the four fiscal quarters after September 3, 2026, with net margin easing to **57%** from **63.8%** in FY2026. It implies **\$206.4 billion** in revenue and **\$117.7 billion** in net income. At management’s **\$61.5 billion** fiscal Q1 guidance midpoint, the following three quarters would need to average about **\$48.3 billion** in revenue. This assumes pricing normalizes through the year. HBM4 shipments and conventional DRAM contract prices are the main checks on that assumption. [Micron fiscal Q4 results and Q1 guidance][release]
 
 ## Valuation framework and limitations
 
